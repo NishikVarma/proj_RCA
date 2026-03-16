@@ -1,0 +1,30 @@
+﻿[project]
+name = "rca-complaint-router"
+version = "1.0.0"
+description = "AI-powered complaint routing system using MLP + NLP"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.1.0",
+    "sentence-transformers>=2.7.0",
+    "transformers>=4.40.0",
+    "scikit-learn>=1.4.0",
+    "lightgbm>=4.0.0",
+    "pandas>=2.1.0",
+    "numpy>=1.26.0",
+    "fastapi>=0.111.0",
+    "uvicorn[standard]>=0.29.0",
+    "python-multipart>=0.0.9",
+    "streamlit>=1.33.0",
+    "matplotlib>=3.8.0",
+    "requests>=2.31.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0.0",
+]
